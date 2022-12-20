@@ -1,1 +1,1 @@
-Esto es un footer![](https://icones.pro/wp-content/uploads/2021/06/icone-github-bleu.png)
+Wiki creada por leogarbarino en github![](https://icones.pro/wp-content/uploads/2021/06/icone-github-bleu.png)
