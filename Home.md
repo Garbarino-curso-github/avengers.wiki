@@ -3,5 +3,5 @@
 Hola Mundo
 
 
-### Para mator información
+### Para mayor información
 Escribame aquí
